@@ -2,7 +2,6 @@
 
 <img width="1519" height="1063" alt="image" src="https://github.com/user-attachments/assets/faa8be82-3252-4f48-a449-3e28ab5fc85f" />
 
-A Mass Spectrometry-based Foundation Model for Decoding the Dark Proteome
 π-SPECFormer, a mass-spectrometry foundation model pre-trained on 291 million spectra through a two-stage framework that combines self-supervised and PSMs-guided representation learning
 
 π-SPECFormer supports de novo peptide sequencing, spectrum clustering and modification detection.
